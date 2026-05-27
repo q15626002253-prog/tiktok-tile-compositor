@@ -1,4 +1,0 @@
-{
-  "buildCommand": "",
-  "startCommand": "python scripts/compositor_service.py"
-}
